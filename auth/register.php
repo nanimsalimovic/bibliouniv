@@ -3,8 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="../assets/css/bootstrap.min.css">
-        <title>Document</title>
+        <title>Register</title>
     </head>
     <body class="bg-light">
 
@@ -19,7 +18,7 @@
                 <div class="col-10 col-sm-7 col-md-6 col-lg-4">
                     <h4 class="mb-4">Inscription</h4>
                     <div id="message" class="mb-3"></div>
-                    <form id="registerForm">
+                    <form id="registerForm" action="" method="post">
                         <div class="mb-3">
                             <label>Nom</label>
                             <input type="text" id="lname" class="form-control" maxlength="25" placeholder="Entrer votre nom">
@@ -51,5 +50,7 @@
                 </div>
             </div>
         </div>
+        <script src="assets/js/jquery-4.1.0.min.js"></script>
+        <script src="ajax/validate.email.matricule.js"></script>     
     </body>
 </html>

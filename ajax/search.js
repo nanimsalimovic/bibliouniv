@@ -2,7 +2,6 @@
 const search = document.querySelector("#search");
 search.addEventListener("input", function(){
 
-    const host = document.location.host + "/includes";
     const url = `includes/db.php?action=searchForBooks&key=${encodeURIComponent(search.value)}`;
     var xhr = new XMLHttpRequest();
     xhr.open("get", url, true);
@@ -74,10 +73,10 @@ $(document).ready(function(){
                         `)
             }
             else 
-                console.error(response);
+                ;//unhandled yet.
         },
         error: function(xhr, status, error){
-            console.log('not ok', error);
+            ;//unhandled yet.
         }
     })
 });
