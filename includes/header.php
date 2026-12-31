@@ -24,7 +24,7 @@
                         <a href="#catalogue" class="nav-link">Catalogue</a>
                     </li>    
                     <li class="nav-item">
-                        <a href="#contact" class="nav-link">Contact</a>
+                        <a href="contact.php" class="nav-link">Contact</a>
                     </li>
                 </ul>
             </div>
