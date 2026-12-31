@@ -34,6 +34,11 @@
                         <textarea name="msg" id="msg" class="form-control" rows="6" cols="50" placeholder="Saisissez votre message ici">
                         </textarea>
                     </div>
+                    <div class="mb-3">
+                        <button class="btn btn-primary w-100">
+                            Envoyer
+                        </button>
+                    </div>
                 </form>    
             </div>
         </div>
