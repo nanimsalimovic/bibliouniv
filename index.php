@@ -59,10 +59,12 @@
     <script src="assets/js/jquery-4.1.0.min.js"></script>
     <script src="ajax/search.js"></script>     
     
-    <footer>
-        <?php
-            include("includes/footer.php");
-        ?>
+    <footer class="footer mt-auto py-3">
+        <div class="container">
+            <?php
+                include("includes/footer.php");
+            ?>
+        </div>
     </footer>
 </body>
 </html>

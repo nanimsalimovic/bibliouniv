@@ -10,7 +10,7 @@ $('#email').on('blur', function(){
         },
         success: function(response){
             console.log(response.data)
-            var alertMsg = $('<div>').addClass('alert alert-danger').text("Email existant !")
+            var alertMsg = $('<div>').addClass('alert alert-danger').text("Email déja inscrits!")
             if (response.status === 'success' && response.data){
                 $('#message').empty().append(alertMsg);
                 return;
@@ -30,7 +30,7 @@ $('#matricule').on('blur', function(){
         },
         success: function(response){
             console.log(response.data);
-            var alertMsg = $('<div>').addClass('alert alert-danger').text('Matricule existant !');
+            var alertMsg = $('<div>').addClass('alert alert-danger').text('Matricule éxistant !');
             if (response.status === 'success' && response.data){
                 $('#message').empty().append(alertMsg);
                 return;
